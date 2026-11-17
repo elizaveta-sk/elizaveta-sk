@@ -6,6 +6,8 @@ This page is a guide to the projects in my GitHub repositories, from APIs to ana
 
 | Project | Description | Stack |
 | --- | --- | --- |
+| [AI Ticket Management System](https://github.com/elizaveta-sk/ai_ticket_management_system) | Support desk for an online course provider: an AI agent answers from a knowledge base and hands the rest to human agents ([live demo](https://aiticketmanagement.netlify.app/contact)). | React, TypeScript, Express, PostgreSQL, Prisma, Vercel AI SDK |
+| [AI Study Projects](https://github.com/elizaveta-sk/ai-study-projects) | AI projects and DeepLearning.AI course labs: agents, RAG, and AI-assisted full-stack development. | Python, Jupyter, Anthropic SDK, OpenAI |
 | [ReserveRight](https://github.com/elizaveta-sk/reserve-right) | Equipment-reservation API with role-based workflows, audit logs, and transaction-safe booking conflict protection. | Node.js, Express, PostgreSQL, JWT, Docker |
 | [Data Analysis Portfolio](https://github.com/elizaveta-sk/data_analysis) | Eight analytical projects covering forecasting, regression, inference, sentiment analysis, and visualisation. | Python, pandas, statistical analysis |
 | [Web Development Projects](https://github.com/elizaveta-sk/web_development_projects) | Back-end APIs, authentication projects, JavaScript applications, and front-end sites. | JavaScript, Express, HTML/CSS |
@@ -36,6 +38,8 @@ This page is a guide to the projects in my GitHub repositories, from APIs to ana
 
 ## Machine learning and AI
 
+- [AI Ticket Management System](https://github.com/elizaveta-sk/ai_ticket_management_system) — AI support desk with ticket classification, knowledge-base auto-resolve, reply polishing and conversation summaries.
+- [AI Study Projects](https://github.com/elizaveta-sk/ai-study-projects) — Claude Code projects, a RAG chatbot, and DeepLearning.AI Agentic AI course labs.
 - [LLM FAQ Bot for Bosch](https://github.com/elizaveta-sk/university_coursework/tree/main/ml%3Aai_projects/llm-faq-bot-for-bosch)
 - [Sugar Price Predictor Using Random Forest](https://github.com/elizaveta-sk/university_coursework/tree/main/ml%3Aai_projects/sugar-price-predictor-using-random-forest)
 - [Big Tech Stock Trading Bot](https://github.com/elizaveta-sk/university_coursework/tree/main/ml%3Aai_projects/trading_bot_for_big_tech_stocks)

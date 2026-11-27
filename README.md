@@ -40,6 +40,7 @@ This page is a guide to the projects in my GitHub repositories, from APIs to ana
 
 - [AI Ticket Management System](https://github.com/elizaveta-sk/ai_ticket_management_system) — AI support desk with ticket classification, knowledge-base auto-resolve, reply polishing and conversation summaries.
 - [AI Study Projects](https://github.com/elizaveta-sk/ai-study-projects) — Claude Code projects, a RAG chatbot, and DeepLearning.AI Agentic AI course labs.
+- [Grammar Speaking Practice](https://github.com/elizaveta-sk/practicing-grammar) — Voice partner for practising English grammar out loud: transcribes learners word for word, corrects the target grammar with Claude, and answers in a natural voice ([live demo](https://practicing-grammar.vercel.app/practice)).
 - [LLM FAQ Bot for Bosch](https://github.com/elizaveta-sk/university_coursework/tree/main/ml%3Aai_projects/llm-faq-bot-for-bosch)
 - [Sugar Price Predictor Using Random Forest](https://github.com/elizaveta-sk/university_coursework/tree/main/ml%3Aai_projects/sugar-price-predictor-using-random-forest)
 - [Big Tech Stock Trading Bot](https://github.com/elizaveta-sk/university_coursework/tree/main/ml%3Aai_projects/trading_bot_for_big_tech_stocks)
